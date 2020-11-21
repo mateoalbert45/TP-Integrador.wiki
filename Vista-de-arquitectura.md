@@ -1,2 +1,2 @@
-![](https://raw.githubusercontent.com/mateoalbert45/TP-Integrador/master/diagramaObjetos1.PNG)
-![](https://imgbox.com/abeDzX6W)
+![Diagrama de objetos- Imagen 1](https://raw.githubusercontent.com/mateoalbert45/TP-Integrador/master/diagramaObjetos1.PNG)
+![Diagrama de objetos - Imagen 2](https://raw.githubusercontent.com/mateoalbert45/TP-Integrador/master/diagramaObjetos2.PNG)
