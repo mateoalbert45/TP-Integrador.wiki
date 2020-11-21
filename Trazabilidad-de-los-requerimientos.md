@@ -1,0 +1,1 @@
+Dar de alta un usuario -> [UsuarioController-newUsuario](https://github.com/mateoalbert45/TP-Integrador/blob/e1e9c7369704a9abf77a960aff814274c03b656a/src/main/java/demo/controller/UsuarioController.java#L50)
