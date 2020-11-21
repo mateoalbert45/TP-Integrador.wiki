@@ -1,2 +1,2 @@
-Diagrama de clases
-![](https://imgur.com/a/vhFbnYm)
+![](https://imgbox.com/ZOCMvdZe)
+![](https://imgbox.com/abeDzX6W)
