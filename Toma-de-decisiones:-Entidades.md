@@ -1,5 +1,5 @@
 
-1- Entidades 
+1- Entidades: 
     Decidimos que íbamos a tener las siguientes entidades. Viaje, Vuelo, Hotel, Plan, PlanVuelo, PlanViaje, Usuario.
 
         Viaje: La entidad viaje contiene todos sus atributos de nomenclatura y una coleccion de (String)Destinos y
