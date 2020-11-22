@@ -1,6 +1,7 @@
 
 1- Entidades 
     Decidimos que íbamos a tener las siguientes entidades. Viaje, Vuelo, Hotel, Plan, PlanVuelo, PlanViaje, Usuario.
+
         Viaje: La entidad viaje contiene todos sus atributos de nomenclatura y una coleccion de (String)Destinos y
          una relacion oneToMany con la entidad Plan. Ya que nuestro viaje se compone de distintos tipos de planes.
         
